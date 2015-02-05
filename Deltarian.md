@@ -1,0 +1,1 @@
+More information to come when version 0.7 is released
