@@ -1,0 +1,2 @@
+Cables are amazing, they are able to transport power from a generator to a machine. And as of 0.0.9, JordsUtils has them included as standard!
+As you would expect, you connect these from generator to machine. If the cable isn't transferring power it will have red in its texture.
