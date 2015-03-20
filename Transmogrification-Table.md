@@ -21,32 +21,22 @@ gr = green
 
 
 Water Generator:
-
 [r,b,y,g]Planks (as long as they are oreDicted to planksWood
-
 [bl]Iron Block
 
 
 Smelter:
-
 [y,b]Emerald Block
-
 [g]Furnace
-
 [r]Diamond Block
 
 
 Ore Purifier:
-
 [y]Iron Bars
-
 [b,r]Diamond Block
-
 [g]Furnace
 
 
 Cable:
-
 [bl]!!ONE BLOCK ABOVE!! Iron Block
-
 [bl]Redstone Block
