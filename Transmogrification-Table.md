@@ -6,8 +6,11 @@ The Transmogrification Table, in it's basic form, has 4 possible inputs indicate
 
 
 Crafting Recipes: (these must be place in the order they are written to ensure it will craft)
+
 Read theses as [side colour]Block
+
 Colour codes:
+
 R = red
 B = black
 Bl = blue
@@ -15,20 +18,35 @@ y = yellow
 g = grey
 gr = green
 
+
+
 Water Generator:
+
 [r,b,y,g]Planks (as long as they are oreDicted to planksWood
+
 [bl]Iron Block
 
+
 Smelter:
+
 [y,b]Emerald Block
+
 [g]Furnace
+
 [r]Diamond Block
 
+
 Ore Purifier:
+
 [y]Iron Bars
+
 [b,r]Diamond Block
+
 [g]Furnace
 
+
 Cable:
+
 [bl]!!ONE BLOCK ABOVE!! Iron Block
+
 [bl]Redstone Block
